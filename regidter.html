@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION</title>
+    <link rel="icon"  type="image"   href="bellboy_hotel_worker_person_man_avatar_icon_196787.ico">
+</head>
+<body background="REGIS BACK IMG.jpg">
+    <table width="100%" bgcolor="powderblue">
+     <tr>
+        <th><a href="mainpage.html" ><font color="BLACK">HOME</font></a></th>
+        <th><a href="regidter.html" ><font color="BLACK">REGISTER HERE</font></a></th>
+        <th><a href="aboutus.html" ><font color="BLACK">ABOUT US</font></a></th>
+        <th><a href="login.html" ><font color="BLACK">LOGIN</font></a></th>
+        <th><a href="contact us.html" ><font color="BLACK">CONTACT US</font></a></th>
+    </tr>
+   </table> 
+    <h2 align="center">Hotel Registration Form</h2>
+
+    <form>
+        <table align="center" border="1" cellpadding="8">
+            
+            <tr>
+                <td>Full Name</td>
+                <td><input type="text" name="fullname"></td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+
+            <tr>
+                <td>Phone Number</td>
+                <td><input type="tel" name="phone"></td>
+            </tr>
+
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td>Room Type</td>
+                <td>
+                    <select name="room">
+                        <option>Single Room</option>
+                        <option>Double Room</option>
+                        <option>Deluxe Room</option>
+                        <option>Suite</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Check-in Date</td>
+                <td><input type="date" name="checkin"></td>
+            </tr>
+
+            <tr>
+                <td>Check-out Date</td>
+                <td><input type="date" name="checkout"></td>
+            </tr>
+
+            <tr>
+                <td>Number of Guests</td>
+                <td><input type="number" name="guests" min="1"></td>
+            </tr>
+
+            <tr>
+                <td>Address</td>
+                <td><textarea name="address" rows="3" cols="20"></textarea></td>
+            </tr>
+
+            <tr align="center">
+                <td colspan="2">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+    <footer><h1 align ="center">WELCOME GUESTS</h1></footer>
+</body>
+</html>
